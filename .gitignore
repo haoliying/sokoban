@@ -1,0 +1,15 @@
+# build outputs
+build/
+out/
+*.apk
+*.aab
+
+# signing material
+*.keystore
+*.jks
+
+# IDE / local config
+.gradle/
+.idea/
+*.iml
+local.properties
